@@ -21,7 +21,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-"""Verify the six covering designs next to this script. Python 3.10+."""
+"""Verify the eight covering designs next to this script. Python 3.10+."""
 
 from hashlib import sha256
 from math import comb
@@ -30,8 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 # (v, k, t) -> (number of distinct blocks, SHA-256 of the ASCII file with LF)
 DESIGNS = {
+    (31, 15, 7): (1033, "add57757679fb7562d853bbbf09d5fc1d26590057e17c817c65e2c19c1425778"),
     (31, 16, 7): (655, "b79902a84bbfaf821065bb183793a2cddd78c3682a416194248dc9323ebc0672"),
     (33, 17, 7): (657, "4b107a3ce04f37d70b5be65afb08c36e433200364ab66d93440eee999125c265"),
+    (33, 17, 8): (2044, "cc972fa6d9f53c542411a743873887a3626ec5ff90318be1cdb7d9906f1516d2"),
     (46, 24, 6): (163, "564153efbeb3321b62aa5d2fb6f75c2be77b5ab212dc741ae10c5a1697eec512"),
     (47, 24, 6): (173, "96d467c888ae1f32c35cd2ca26136c082ab96c5e5205a0f03b0bef194b85e21d"),
     (48, 25, 6): (166, "dcb029144f41e37066f70584db1aa4daad24a1da097252acdc083c5b0c8471b5"),
